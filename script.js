@@ -31,7 +31,7 @@ function handleRatingClick(rating){
         star.classList.add("active")
       }
     })
-    selectedRating = rating
+    selectedRating = parseInt(rating)
 }
 
 function handleCommentClick(commentId){
@@ -93,26 +93,22 @@ function postReviewBtnClick(){
   render()
   movieTitleInput.value =""
   reviewInput.value= ""
-  newReview.rating = 0 ;
   document.querySelectorAll(".star").forEach(function(star){
     star.classList.remove("active");
-  })
-  
+  }) 
 }
 
 
 function generateStarsHtml(rating) {
-    let starsHtml = '';
+    let starClass = '';
     for (let i = 1; i <= 5; i++) {
-        let starClass;
         if (i <= rating) {
-            starClass = 'rating-star';
+            starClass += '<i class="fas fa-star rating-star"></i>';
         } else {
-            starClass = 'empty';
+            starClass +=  '<i class="far fa-star rating-star" style="color: #ddd;"></i>';
         }
-        starsHtml += `<i class="fas fa-star star ${starClass}" data-rating="${i}"></i>`;
     }
-    return starsHtml;
+    return starClass;
 }
 
 function getFeedHtml(){
