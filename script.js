@@ -71,8 +71,6 @@ function handleLikeClick(likeId) {
   render();
 }
 
-
-
 postReviewBtn.addEventListener("click", postReviewBtnClick);
 
 function postReviewBtnClick(){
@@ -97,7 +95,6 @@ function postReviewBtnClick(){
     star.classList.remove("active");
   }) 
 }
-
 
 function generateStarsHtml(rating) {
     let starClass = '';
@@ -176,5 +173,4 @@ function getFeedHtml(){
 function render(){
     feedHtml.innerHTML = getFeedHtml()
 }
-
-render() 
+render()

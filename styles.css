@@ -245,7 +245,7 @@ textarea {
   padding: 40px;
   font-style: italic;
 }
-.star.empty {
+.star {
   color: #ddd;
   font-size: 18px;   
 }
